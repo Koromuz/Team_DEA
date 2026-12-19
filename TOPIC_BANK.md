@@ -30,7 +30,7 @@ As online learning continues to be adopted by educational institutions, maintain
 - False positives caused by environmental factors, lighting conditions, and camera quality
 
  
-**Team Interest (1-5):** ___
+**Team Interest (1-5):** 5
  
 ---
  
@@ -65,7 +65,7 @@ The current NU Professor Queuing System located in front of the faculty offices.
 - Resistance from faculty members and administrators to replace the existing system
 
  
-**Team Interest (1-5):** ___
+**Team Interest (1-5):** 3
  
 ---
  
@@ -102,7 +102,7 @@ AI chatbots performance gradually gets worse as long term the models answers get
 - Available data for improving retention of a model
 
  
-**Team Interest (1-5):** ___
+**Team Interest (1-5):** 4
  
 ---
  
@@ -150,7 +150,7 @@ Survey paper-AI powered career recommendation For Students
 * Students relying entirely on AI recommendations instead of considering their personal interests and career goals.
 
  
-**Team Interest (1-5):** ___
+**Team Interest (1-5):** 3
  
 ---
  
@@ -186,4 +186,4 @@ Paradox of “Humanizing” LLM-Generated Text" conducted by Creanga and Dinuon 
 * Incomplete homoglyph coverage, a fixed mapping cannot cover every look-alike character, so results depend on the mapping used.
 
  
-**Team Interest (1-5):** ___
+**Team Interest (1-5):** 4
